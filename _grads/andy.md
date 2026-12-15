@@ -1,8 +1,9 @@
 ---
 layout: page
-title: "Andy Hicks" # this must match the name you publish under for the ADS search to work
-image: "/assets/images/Andy.jpeg"   # path to your photo
-external_url: https://ahicks778.github.io/      # optional (personal website / scholar / etc.)
+title: "Andy Hicks" 
+image: "/assets/images/Andy.jpeg"   
+external_url: https://ahicks778.github.io
 text: |
   Andy works on better understanding the dynamics of stellar systems.
 ---
+<h1> {{ page.title}} </h1>
